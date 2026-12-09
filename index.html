@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jegyautomata</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <div class="kartya">
+            <h1>Vasúti jegy árkalkulátor</h1>
+            <form id="urlap">
+                <div class="sor">
+                    <label for="tavolsag">Távolság:</label>
+                    <input type="number" name="tavolsag" id="tavolsag" min="1" required>
+                </div>
+
+                <div class="sor">
+                    <label for="tipus">Jegy típusa:</label>
+                    <select name="tipus" id="tipus">
+                        <option value="1">1. osztály</option>
+                        <option value="2">2. osztály</option>
+                    </select>
+                </div>
+
+                <div class="sor kedvezmeny-blokk">
+                    <span>Kedvezmény:</span>
+                    <div class="radio-csoport">
+                        <div>
+                            <input type="radio" id="50" value="50" name="kedvezmeny">
+                            <label for="50">50%-os kedvezmény</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="70" value="70" name="kedvezmeny">
+                            <label for="70">70%-os kedvezmény</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="0" value="0" name="kedvezmeny" checked>
+                            <label for="0">Nincs kedvezmény</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="kalkulacio" type="submit">Kalkuláció</button>
+            </form>
+
+            <div id="eredmeny_doboz" class="rejtett">
+                <hr id="szamolas_utan">
+                <div class="eredmeny-sor">
+                    <span>Távolság:</span>
+                    <span id="eredmeny_tavolsag"></span>
+                </div>
+                <div class="eredmeny-sor">
+                    <span>Típus:</span>
+                    <span id="eredmeny_tipus"></span>
+                </div>
+                <div class="eredmeny-sor">
+                    <span>Kedvezmény:</span>
+                    <span id="eredmeny_kedvezmeny"></span>
+                </div>
+                <div class="eredmeny-sor">
+                    <span>Fizetendő:</span>
+                    <span id="fizetendo"></span>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

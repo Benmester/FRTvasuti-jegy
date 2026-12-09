@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    background-color: #ffffff;
+}
+
+.kartya {
+    width: 380px;
+    min-height: 480px;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 25px 30px;
+}
+
+h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.sor {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.sor>label,
+.sor>span {
+    width: 110px;
+    font-size: 15px;
+}
+
+#tavolsag {
+    width: 150px;
+    padding: 2px 4px;
+}
+
+#tipus {
+    width: 100px;
+    padding: 2px;
+}
+
+.kedvezmeny-blokk {
+    margin-top: 18px;
+    align-items: center;
+}
+
+.radio-csoport div {
+    margin-bottom: 3px;
+    font-size: 15px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 4px 12px;
+    cursor: pointer;
+}
+
+.rejtett {
+    display: none;
+}
+
+hr {
+    margin: 25px 0 20px 0;
+    border: 0;
+    border-top: 1px solid #aaa;
+}
+
+.eredmeny-sor {
+    display: flex;
+    font-style: italic;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.eredmeny-sor span:first-child {
+    width: 110px;
+}
